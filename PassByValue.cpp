@@ -20,7 +20,7 @@ int main(){
     cin >> usrNum;
     cout << "you entered: " << usrNum;
 
-    // send usrInt to addOne function by value, taking note that usrInt did not actually change
+    // send usrNum to addOne function by value, taking note that usrNum did not actually change
     cout << "\n\nadding one to your integer: " << addOne(usrNum);
     cout << "\noriginal value still: " << usrNum;
     cout << "\n";
