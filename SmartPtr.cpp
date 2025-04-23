@@ -1,4 +1,4 @@
-// Demonstrate a smart pointer use with unique_ptr in C++
+// Demonstrate smart pointer use with unique_ptr in C++
 // c++ SmartPtr.cpp -o SmartPtr && ./SmartPtr
 // Author: Jason Hodges
 
